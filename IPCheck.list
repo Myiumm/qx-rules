@@ -1,0 +1,5 @@
+# IP 检测网站分流 (Quantumult X)
+HOST-SUFFIX,ip.sb
+HOST-SUFFIX,ping0.cc
+HOST-SUFFIX,ippure.com
+HOST-SUFFIX,ipinfo.io
