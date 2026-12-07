@@ -1,0 +1,7 @@
+# WhatsApp 分流 (Quantumult X)
+HOST-SUFFIX,whatsapp.com
+HOST-SUFFIX,whatsapp.net
+HOST-SUFFIX,whatsapp.biz
+HOST-SUFFIX,wa.me
+HOST-KEYWORD,whatsapp
+HOST,graph.facebook.com
