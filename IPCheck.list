@@ -3,3 +3,24 @@ HOST-SUFFIX,ip.sb
 HOST-SUFFIX,ping0.cc
 HOST-SUFFIX,ippure.com
 HOST-SUFFIX,ipinfo.io
+# 常见 IP 回显接口 (检测站会调用，避免分流后出口不一致)
+HOST-SUFFIX,ipify.org
+HOST-SUFFIX,ipapi.co
+HOST-SUFFIX,ip-api.com
+HOST-SUFFIX,ipapi.is
+HOST-SUFFIX,ifconfig.me
+HOST-SUFFIX,ifconfig.co
+HOST-SUFFIX,icanhazip.com
+HOST-SUFFIX,ipleak.net
+HOST-SUFFIX,browserleaks.com
+HOST-SUFFIX,whoer.net
+HOST-SUFFIX,ipdata.co
+HOST-SUFFIX,ipgeolocation.io
+HOST-SUFFIX,ip.cn
+HOST-SUFFIX,ipip.net
+HOST-SUFFIX,ip138.com
+HOST-SUFFIX,cip.cc
+HOST-SUFFIX,ipw.cn
+HOST-SUFFIX,useragentinfo.com
+HOST-SUFFIX,ipshudi.com
+HOST-SUFFIX,scamalytics.com
